@@ -1,8 +1,6 @@
 ---
 title: Django, RDS, and AWS Lambda – Connection Pooling Explained
-date: 2026-03-21 00:00:00 +/-0000
-categories: [Databases, Connections, Django]
-tags: [Concept]     # TAG names should always be lowercase
+nav_order: 1
 ---
 
 ## Connection Pooling with Django and AWS RDS

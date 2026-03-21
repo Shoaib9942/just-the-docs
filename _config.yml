@@ -1,8 +1,10 @@
 title: Engineering Gems
-description: A starter template for a Jeykll site using the Just the Docs theme!
+description: Small ideas, powerful insights, and practical knowledge every engineer can use.
 theme: just-the-docs
 
 url: https://just-the-docs.github.io
+nav_sort: case_sensitive
+search_enabled: true
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+# aux_links:
+  # Template Repository: https://github.com/just-the-docs/just-the-docs-template
