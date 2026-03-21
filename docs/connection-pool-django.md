@@ -1,6 +1,6 @@
 ---
 title: Django, RDS, and AWS Lambda – Connection Pooling Explained
-nav_order: 1
+nav_order: 3
 ---
 
 ## Connection Pooling with Django and AWS RDS
